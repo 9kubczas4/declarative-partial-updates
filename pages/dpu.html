@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Native DPU stream</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">HTML-only</p>
+        <h1>Streaming travel dashboard</h1>
+        <p>
+          This response sends the travel dashboard shell immediately. Native DPU
+          support applies each card patch as it arrives.
+        </p>
+        <nav class="switcher" aria-label="Demo mode">
+          <a href="/normal">Normal JS</a>
+          <a href="/dpu" aria-current="page">DPU stream</a>
+        </nav>
+      </header>
+
+      <section class="grid">
+        {{dpuSkeletonGrid}}
+        <!-- DPU_STREAM -->
+      </section>
+    </main>
+  </body>
+</html>

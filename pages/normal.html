@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Normal render</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Vanilla JS</p>
+        <h1>Normal travel dashboard</h1>
+        <p>
+          The browser waits for all travel data, then JavaScript replaces the
+          whole grid once the slow flight status has arrived.
+        </p>
+        <nav class="switcher" aria-label="Demo mode">
+          <a href="/normal" aria-current="page">Normal JS</a>
+          <a href="/dpu">DPU stream</a>
+        </nav>
+      </header>
+
+      <section class="grid" id="cards" aria-live="polite">
+        {{skeletonGrid}}
+      </section>
+    </main>
+    <script src="/normal.js" type="module"></script>
+  </body>
+</html>
